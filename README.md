@@ -13,8 +13,6 @@ Ideal para praticar lógica de programação, estruturas condicionais e controle
 ---+---+---
 7 | 8 | 9
 
-yaml
-Copiar código
 
 Os jogadores se alternam digitando um número de 1 a 9 para jogar na posição desejada.  
 O jogo detecta automaticamente **vitória**, **empate** e oferece a opção de **jogar novamente**.
@@ -27,11 +25,6 @@ Para rodar o jogo, salve o código abaixo em um arquivo chamado `tictactoe_p.py`
 
 ```bash
 python3 tictactoe_p.py
-⚠️ É necessário ter o Python 3.8 ou superior instalado.
-
-📜 Código Fonte
-python
-Copiar código
 #!/usr/bin/env python3
 """
 Tic-Tac-Toe (Jogo da Velha) — 2 Jogadores
@@ -121,7 +114,9 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+```
 🧠 Funcionalidades
+
 Interface simples via terminal
 
 Alternância automática entre os jogadores
@@ -135,21 +130,8 @@ Opção de repetir a partida
 Tratamento de interrupção (Ctrl+C)
 
 👨‍💻 Autor
+
 Gabriel Mathne Araujo Silva
-📍 Engenharia de Software — UnB / CEUB
-💼 GitHub
-🔗 LinkedIn
-
-🪪 Licença
-Distribuído sob a licença MIT.
-Você pode usar, modificar e redistribuir livremente, desde que mantenha os créditos.
-
-yaml
-Copiar código
-MIT License © 2025 Gabriel Mathne
-yaml
-Copiar código
-
----
-
-Deseja que eu adicione também um **badge de linguagem** (ex: `![Python](https://img.shields.io/badge/Py
+📍 Engenharia de Software — CEUB
+💼 GitHub https://github.com/gabrielmathne
+💼 [LinkedIn](https://www.linkedin.com/in/gabriel-mathne-silva-486878377) 
