@@ -1,9 +1,41 @@
-# Tic-tac-toe
-Um exemplo de um dos projetos que eu desenvolvi. 
+# 🧩 Tic-Tac-Toe (Jogo da Velha) — 2 Jogadores
+
+Um jogo da velha simples e funcional para **dois jogadores humanos**, desenvolvido em **Python 3** e executado diretamente no terminal.  
+Ideal para praticar lógica de programação, estruturas condicionais e controle de fluxo.
+
+---
+
+## 🕹️ Demonstração
+
+1 | 2 | 3
+---+---+---
+4 | 5 | 6
+---+---+---
+7 | 8 | 9
+
+yaml
+Copiar código
+
+Os jogadores se alternam digitando um número de 1 a 9 para jogar na posição desejada.  
+O jogo detecta automaticamente **vitória**, **empate** e oferece a opção de **jogar novamente**.
+
+---
+
+## 🚀 Execução
+
+Para rodar o jogo, salve o código abaixo em um arquivo chamado `tictactoe_p.py` e execute no terminal:
+
+```bash
+python3 tictactoe_p.py
+⚠️ É necessário ter o Python 3.8 ou superior instalado.
+
+📜 Código Fonte
+python
+Copiar código
 #!/usr/bin/env python3
 """
 Tic-Tac-Toe (Jogo da Velha) — 2 Jogadores
-Execução: python tictactoe_2p.py
+Execução: python tictactoe_p.py
 Controles: digite um número de 1 a 9 para jogar na posição indicada.
 Layout das posições:
 
@@ -89,4 +121,35 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+🧠 Funcionalidades
+Interface simples via terminal
 
+Alternância automática entre os jogadores
+
+Validação de jogadas e mensagens de erro
+
+Detecção automática de vitória e empate
+
+Opção de repetir a partida
+
+Tratamento de interrupção (Ctrl+C)
+
+👨‍💻 Autor
+Gabriel Mathne Araujo Silva
+📍 Engenharia de Software — UnB / CEUB
+💼 GitHub
+🔗 LinkedIn
+
+🪪 Licença
+Distribuído sob a licença MIT.
+Você pode usar, modificar e redistribuir livremente, desde que mantenha os créditos.
+
+yaml
+Copiar código
+MIT License © 2025 Gabriel Mathne
+yaml
+Copiar código
+
+---
+
+Deseja que eu adicione também um **badge de linguagem** (ex: `![Python](https://img.shields.io/badge/Py
